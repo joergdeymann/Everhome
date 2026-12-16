@@ -193,3 +193,10 @@
 {"type":"chat","scope":"selected","tag":"CHAT","groupName":null,"targets":[6],"from":5,"fromName":"Player 5","fromSpecies":"Katze","fromAdmin":false,"text":"test","timestamp":1787786145320}
 {"type":"chat","scope":"group","tag":"EVENT","groupName":"Test","targets":null,"from":5,"fromName":"Player 5","fromSpecies":"Katze","fromAdmin":false,"text":"x","timestamp":1787787913983}
 {"type":"chat","scope":"group","tag":"EVENT","groupName":"Test","targets":null,"from":5,"fromName":"Player 5","fromSpecies":"Katze","fromAdmin":false,"text":"HU","timestamp":1787787921865}
+{"type":"chat","scope":"world","tag":"WORLD","groupName":null,"targets":null,"from":3,"fromName":"Player 3","fromSpecies":"Schildkröte","fromAdmin":false,"text":"Hallo","timestamp":1797391652820}
+{"type":"chat","scope":"world","tag":"WORLD","groupName":null,"targets":null,"from":3,"fromName":"Player 3","fromSpecies":"Schildkröte","fromAdmin":false,"text":"Player 1,Hallo","timestamp":1797391772549}
+{"type":"chat","scope":"selected","tag":"CHAT","groupName":null,"targets":[1],"from":3,"fromName":"Player 3","fromSpecies":"Schildkröte","fromAdmin":false,"text":"Hi","timestamp":1797391850364}
+{"type":"chat","scope":"selected","tag":"CHAT","groupName":null,"targets":[1],"from":4,"fromName":"Player 4","fromSpecies":"Hund","fromAdmin":false,"text":"Hallo Moin","timestamp":1797392003422}
+{"type":"chat","scope":"selected","tag":"CHAT","groupName":null,"targets":[4],"from":1,"fromName":"Player 1","fromSpecies":"Hund","fromAdmin":false,"text":"Hallo 4","timestamp":1797392239001}
+{"type":"chat","scope":"selected","tag":"CHAT","groupName":null,"targets":[4],"from":1,"fromName":"Player 1","fromSpecies":"Hund","fromAdmin":false,"text":"Hallo 1","timestamp":1797392249504}
+{"type":"chat","scope":"selected","tag":"CHAT","groupName":null,"targets":[4,1,3],"from":1,"fromName":"Player 1","fromSpecies":"Hund","fromAdmin":false,"text":"Hallo 3","timestamp":1797392272008}
